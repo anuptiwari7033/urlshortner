@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>URL Shortener</title>
+    <style>
+        body { font-family: Arial; padding: 40px; }
+        input { padding: 10px; width: 300px; }
+        button { padding: 10px; }
+    </style>
+</head>
+<body>
+
+<h2>URL Shortener</h2>
+
+<form action="/api/shorten" method="POST">
+    <input type="text" name="longUrl" placeholder="Enter long URL" required />
+    <button type="submit">Generate</button>
+</form>
+
+<% if (shortUrl) { %>
+    <p><strong>Short URL:</strong></p>
+    <a href="<%= shortUrl %>" target="_blank">
+        <%= shortUrl %>
+    </a>
+<% } %>
+
+</body>
+</html>
