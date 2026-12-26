@@ -2,10 +2,10 @@ const mongoose = require("mongoose");
 
 const connectDB = async () => {
     try {
-        await mongoose.connect("mongodb+srv://anup:Anup%40123@cluster0.iq7y4xo.mongodb.net/crud?retryWrites=true&w=majority");
-        console.log("MongoDB Connected ✔");
+        await mongoose.connect(process.env.MONGO_URI);
+        console.log("MongoDB connected");
     } catch (error) {
-        console.log("MongoDB Error ❌", error);
+        console.error("MongoDB connection failed:", error.message);
         process.exit(1);
     }
 };

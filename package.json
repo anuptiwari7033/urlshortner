@@ -4,8 +4,16 @@
     "ejs": "^3.1.10",
     "express": "^5.2.1",
     "express-session": "^1.18.2",
-    "mongodb": "^7.0.0",
     "mongoose": "^9.0.1",
-    "nanoid": "^5.1.6"
+    "nanoid": "^5.1.6",
+    "dotenv": "^16.4.5"
+  },
+  "name": "url-shortener",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
   }
 }

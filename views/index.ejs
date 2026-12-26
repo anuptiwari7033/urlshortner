@@ -17,6 +17,10 @@
     <button type="submit">Generate</button>
 </form>
 
+<% if (error) { %>
+    <p role="alert"><%= error %></p>
+<% } %>
+
 <% if (shortUrl) { %>
     <p><strong>Short URL:</strong></p>
     <a href="<%= shortUrl %>" target="_blank">
